@@ -1,2 +1,0 @@
-Remediation for DU01 (Duplication - Redundant FR/US definitions) was addressed by adding T106 to tasks.md.
-IN01 (Inconsistency - Inconsistent terminology for the end-user) was considered sufficiently addressed by existing clarity, requiring no direct modification.
