@@ -1,0 +1,2 @@
+The `analysis_report.md` file contains the findings of the cross-artifact consistency and quality analysis. It includes coverage gaps, constitution alignment issues, inconsistencies, and duplications, along with severity, location, summary, and recommendation for each finding. The report also provides a coverage summary, constitution alignment issues, unmapped tasks, and metrics.
+Next steps are to address the identified MEDIUM and LOW severity issues, and the user can request remediation edits.

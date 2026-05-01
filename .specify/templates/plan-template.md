@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **I. Rapid Delivery & Architectural Simplicity**: Prioritize rapid delivery, architectural simplicity, and avoiding over-engineering. Maintain a strong separation of concerns and highly readable code.
+- **II. Multi-Tenant by Column**: All entities must belong to a tenant, identified by `tenant_id`. Every query must filter by tenant, never returning cross-tenant data. Tenant context must come from authentication, not payload.
+- **III. Clean Architecture & Domain-Oriented Design**: Follow Pragmatic Clean Architecture and Domain-oriented design. Controllers receive requests, validate DTOs, and call Use Cases (never contain business rules). Use Cases implement business rules and orchestrate the domain. Entities represent domain concepts and invariants. Repositories handle data persistence and ORM mapping (never contain business rules).
+- **IV. Robust Authentication & Authorization**: JWT is mandatory, containing `user_id`, `tenant_id`, and `roles`. Authorization is handled via Guards and Roles.
+- **V. Comprehensive Testing**: Unit tests are mandatory for Use Cases and Domain logic. Integration tests are mandatory for Controllers and Database interactions.
 
 ## Project Structure
 

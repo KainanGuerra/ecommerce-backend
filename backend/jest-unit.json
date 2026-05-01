@@ -1,0 +1,7 @@
+{
+  "extends": "./jest.config.ts",
+  "testRegex": ".spec.ts$",
+  "collectCoverageFrom": ["**/*.(t|j)s"],
+  "coverageDirectory": "../coverage/unit",
+  "testPathIgnorePatterns": ["/node_modules/", ".e2e-spec.ts$"]
+}
