@@ -15,13 +15,14 @@ import redisConfig from './config/redis.config';
 import jwtConfig from './config/jwt.config';
 import r2Config from './config/r2.config';
 import sendgridConfig from './config/sendgrid.config';
+import googleConfig from './config/google.config';
 import { loggerConfig } from './config/logger.config';
 
 @Module({
   imports: [
     ConfigModule.forRoot({
       isGlobal: true,
-      load: [appConfig, databaseConfig, redisConfig, jwtConfig, r2Config, sendgridConfig],
+      load: [appConfig, databaseConfig, redisConfig, jwtConfig, r2Config, sendgridConfig, googleConfig],
     }),
     WinstonModule.forRoot(loggerConfig),
     DatabaseModule,
